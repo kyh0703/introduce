@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+*.local
+coverage
+.DS_Store
+resume_*.pdf
+resume_*.pdf:Zone.Identifier
+generated-*.png
